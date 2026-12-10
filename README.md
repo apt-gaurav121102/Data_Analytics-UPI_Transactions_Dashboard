@@ -187,7 +187,7 @@ It also demonstrates the practical application of data analytics and visualizati
 
 Aspiring Data Analyst | Software Developer
 
-GitHub: [Add Your GitHub Profile Link](https://github.com/)
+GitHub: [Add Your GitHub Profile Link](https://github.com/apt-gaurav121102)
 
 ---
 
